@@ -1,16 +1,15 @@
-using System.Reflection;
-using System.Runtime.CompilerServices;
+﻿using System.Reflection;
 using System.Runtime.InteropServices;
 
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("OutlookAddinTemplate")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("OutlookNotificationAddIn")]
+[assembly: AssemblyDescription("Wtyczka subskrybująca wydarzenie nadchodzących maili na wskazaną skrzynkę.")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("OutlookAddinTemplate")]
-[assembly: AssemblyCopyright("Copyright ©  2026")]
+[assembly: AssemblyCompany("Aveneid")]
+[assembly: AssemblyProduct("OutlookNotificationAddIn")]
+[assembly: AssemblyCopyright("Copyright © Aveneid 2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -20,7 +19,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("7bb26882-8dea-4e87-ad5b-b6a4c81f0eb4")]
+[assembly: Guid("fd304fa6-77af-4a6d-8271-0b65b96efa35")]
 
 // Version information for an assembly consists of the following four values:
 //
@@ -32,5 +31,6 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers 
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1")]
+[assembly: AssemblyFileVersion("1.1")]
+
